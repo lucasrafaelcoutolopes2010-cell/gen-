@@ -1,0 +1,22 @@
+{
+    "dbs": {
+        "TMylXbXTWz": {
+            "color": "#313338",
+            "banner": "https://images-ext-1.discordapp.net/external/4ZbFdMRVWj0iAl95Qz1A-CYG_lagrhN03tohxZ3_TsI/%3Fsize%3D4096/https/cdn.discordapp.com/banners/1073624133298028554/14a0e42da7622d4d6f39eade563831d5.webp?format=webp"
+        },
+        "generator":  {
+            "nome": "Ryzen Solutions Gerador",
+            "canal-gen": "1183130949425320046",
+            "banner-gen": "https://images-ext-2.discordapp.net/external/mjzpYmrCTFbpkBG0fwqFx2V4Vyu-VJNhRHQSG44SL0M/%3Fsize%3D4096/https/cdn.discordapp.com/banners/1176664348140253185/a_ac7d24f598f487463919f3c0f0cf0fd8.gif"
+        }
+    },
+    "emojis": {
+        "alls": {
+            "selecionado-gen": "📌",
+            "serviço-gen": "📑",
+            "conta-gen": "🧪",
+            "gerada-gen": "🔎",
+            "estoque-gen": "<:caixa:1288205639373426778>"
+        }
+    }
+}
