@@ -4,7 +4,6 @@
     "akaneko": "^5.2.8",
     "better-sqlite3": "^11.5.0",
     "big-integer": "^1.6.51",
-    "canvas": "^2.11.2",
     "chalk": "^4.1.2",
     "crypto": "^1.0.1",
     "discord-arts": "^0.4.0",
